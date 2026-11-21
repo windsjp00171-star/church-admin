@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased] — 2026-11-22
+
+### Added
+- 頁尾加上開發者 EMMARK 的作品集與 Vibe Coding 實戰課連結
+
 ## [Unreleased] — 2026-11-21
 
 ### Added
