@@ -3,6 +3,7 @@
 ## [Unreleased] — 2026-11-22
 
 ### Added
+- 加上 Google Search Console 的網站驗證標記
 - 頁尾加上開發者 EMMARK 的作品集與 Vibe Coding 實戰課連結
 
 ## [Unreleased] — 2026-11-21
